@@ -10,6 +10,13 @@ keyword = st.text_input('Enter additional keyword for search')
 num_of_tags = st.number_input('Enter number of tags to load', 1, 2)
 load_tag_ideas = st.button('Load tag ideas')
 
+file_paths = [
+    "sampleface.co.uk.json",
+    "cultrface.co.uk.json",
+    "logicface.co.uk.json",
+    "playrface.co.uk.json"
+]
+
 def load_da_taxonomies():
     da_file_paths = [
         "distantarcade.co.uk.json",
